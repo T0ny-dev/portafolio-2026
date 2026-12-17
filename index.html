@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en" data-look="plano">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tony Rodríguez, compulsive builder</title>
+<meta name="description" content="Full stack developer, product builder and teacher from Reynosa, Mexico. Web scraping, SaaS and AI agents. Now building Loomin.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tony Rodríguez, compulsive builder">
+<meta property="og:description" content="Web scraping, full stack and AI agents. From Reynosa, Mexico.">
+<meta property="og:image" content="%SITE%/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A detective cat in a forest at night, next to the name Tony Rodríguez">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<a class="skip" href="#now" data-es="Saltar al contenido">Skip to content</a>
+
+<header class="nav">
+  <a class="logo" href="#top"><img src="/logo.svg" width="36" height="48" alt="">Tony</a>
+  <a class="cv" id="cv" href="/Antonio-Rodriguez-CV-EN.pdf" download data-es="Descargar CV">Download CV</a>
+  <nav id="menu" popover aria-label="Menu" data-es-label="Menú">
+    <a href="#github">GitHub</a>
+    <a href="#now" data-es="Ahora">Now</a>
+    <a href="#channel" data-es="Canal">Channel</a>
+    <a href="#path" data-es="Camino">Path</a>
+    <a href="#projects" data-es="Proyectos">Projects</a>
+    <a href="#contact" data-es="Contacto">Contact</a>
+  </nav>
+  <button id="lang" type="button" aria-label="Cambiar a español">ES</button>
+  <button id="burger" type="button" popovertarget="menu" aria-label="Menu" data-es-label="Menú"><i></i><i></i></button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="sky" aria-hidden="true">
+      <i class="moon" data-depth=".1"></i>
+      <i class="stroke-a" data-depth=".2"></i>
+      <i class="stroke-b" data-depth=".35"></i>
+      <i class="far" data-depth=".55"></i>
+      <i class="near" data-depth="1"></i>
+    </div>
+    <div class="hero-text">
+      <h1 id="title" data-es="Soy Tony, constructor compulsivo.">I’m Tony, a compulsive builder.</h1>
+      <p data-es="Desarrollo desde hace 6 años: web scraping, full stack y productos que llegan a su primera venta. También doy clases. No sé quedarme quieto.">I have been a developer for 6 years: web scraping, full stack, and products that reach their first sale. I also teach. I can’t sit still.</p>
+      <p class="open" data-es="Disponible para proyectos de scraping e IA">Available for scraping and AI projects</p>
+      <div class="actions">
+        <a class="btn" href="#now" data-es="Qué estoy construyendo">See what I’m building</a>
+        <a class="link" href="#contact" data-es="Escríbeme">Write to me</a>
+      </div>
+    </div>
+    <div class="show">
+      <button id="cat" class="cat" type="button" aria-label="Detective cat. Press to make him move." data-es-label="Gato detective. Presiona para que se mueva.">
+        <img src="/cat.webp" alt="" width="900" height="1000">
+        <canvas aria-hidden="true"></canvas>
+        <svg class="fire" viewBox="0 0 120 130" aria-hidden="true">
+          <path class="f1" d="M60 12c8 22 34 34 34 66 0 24-16 38-34 38S26 102 26 78c0-18 10-24 14-40 8 6 10 12 10 18 8-10 12-26 10-44z" fill="#e2572b"/>
+          <path class="f2" d="M62 42c4 16 22 24 22 44 0 18-11 28-24 28S37 104 37 88c0-12 8-16 10-26 6 4 8 8 8 12 5-8 8-18 7-32z" fill="#f59a3c"/>
+          <path class="f3" d="M61 70c3 9 12 14 12 26 0 11-6 18-13 18s-13-6-13-16c0-11 11-15 14-28z" fill="#ffe08a"/>
+          <path d="M14 108l88 12-2 10-88-12zM106 108l-88 12 2 10 88-12z" fill="#4a2c20"/>
+        </svg>
+        <span class="sparks" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b></span>
+      </button>
+      <div class="looks" role="group" aria-label="Drawing style" data-es-label="Estilo de dibujo">
+        <button type="button" data-set-look="plano" aria-pressed="true" data-es="Color base">Base color</button>
+        <button type="button" data-set-look="cartoon" aria-pressed="false">Cartoon</button>
+        <button type="button" data-set-look="spider" aria-pressed="false">Spider-Verse</button>
+        <button type="button" data-set-look="anime" aria-pressed="false">Anime</button>
+        <button type="button" data-set-look="noche" aria-pressed="false" data-es="Fogata">Campfire</button>
+        <button type="button" data-set-look="3d" aria-pressed="false">3D</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="numbers" class="band" aria-label="Results" data-es-label="Resultados">
+    <ul class="figures">
+      <li><b>100+</b><span data-es="sistemas de scraping para Latinoamérica">scraping systems for Latin America</span></li>
+      <li><b>1,500+</b><span data-es="maestros capacitados en un proyecto">teachers trained in one project</span></li>
+      <li><b data-es="3.º">3rd</b><span data-es="lugar en el hackathon de Ucamp y Globant, con LaborCamp">place at the Ucamp and Globant hackathon, with LaborCamp</span></li>
+      <li><b>10</b><span data-es="años de voluntariado">years as a volunteer</span></li>
+    </ul>
+  </section>
+
+  <section id="github" class="band github">
+    <div class="split">
+      <h2 data-es="Mi trabajo en GitHub">My work on GitHub</h2>
+      <div>
+        <p class="lead" data-es="Mi actividad en GitHub, en vivo. Son 81 repositorios públicos: desde mis primeros ejercicios hasta los proyectos de hoy.">My GitHub activity, live. There are 81 public repositories, from my first exercises to my projects today.</p>
+        <a class="btn" href="https://github.com/T0ny-dev" data-es="Ver mi GitHub">See my GitHub</a>
+      </div>
+    </div>
+    <ul class="gh">
+      <li><b id="gh-total">1,503</b><span data-es="contribuciones desde abril de 2022">contributions since April 2022</span></li>
+      <li><b id="gh-current">8</b><span data-es="días seguidos, racha actual">days in a row, current streak</span></li>
+      <li><b id="gh-longest">19</b><span data-es="días, la racha más larga">days, longest streak</span></li>
+    </ul>
+    <svg class="calendar" viewBox="0 0 739 95" role="img" aria-label="Contributions per day, last months" data-es-label="Contribuciones por día, últimos meses"></svg>
+    <div class="langs">
+      <h3 data-es="Lenguajes en mis commits (los 5 principales)">Languages in my commits (top 5)</h3>
+      <div class="bar" aria-hidden="true"><i style="width:40.6%;background:#f1e05a"></i><i style="width:32%;background:#e8633f"></i><i style="width:12.7%;background:#9a6bd0"></i><i style="width:7.6%;background:#ff8a4a"></i><i style="width:7.1%;background:#4d94dd"></i></div>
+      <ul><li><i style="background:#f1e05a"></i>JavaScript 41%</li><li><i style="background:#e8633f"></i>HTML 32%</li><li><i style="background:#9a6bd0"></i>CSS 13%</li><li><i style="background:#ff8a4a"></i>Astro 8%</li><li><i style="background:#4d94dd"></i>TypeScript 7%</li></ul>
+    </div>
+    <ul class="icons">
+      <li><img src="/stack/react.svg" width="44" height="44" loading="lazy" alt="">React, React Native</li>
+      <li><img src="/stack/nextjs.svg" width="44" height="44" loading="lazy" alt="">Next.js</li>
+      <li><img src="/stack/javascript.svg" width="44" height="44" loading="lazy" alt="">JavaScript</li>
+      <li><img src="/stack/typescript.svg" width="44" height="44" loading="lazy" alt="">TypeScript</li>
+      <li><img src="/stack/nodejs.svg" width="44" height="44" loading="lazy" alt="">Node.js</li>
+      <li><img src="/stack/express.svg" width="44" height="44" loading="lazy" alt="" class="inv">Express</li>
+      <li><img src="/stack/puppeteer.svg" width="44" height="44" loading="lazy" alt="">Puppeteer</li>
+      <li><img src="/stack/supabase.svg" width="44" height="44" loading="lazy" alt="">Supabase</li>
+      <li><img src="/stack/postgresql.svg" width="44" height="44" loading="lazy" alt="">PostgreSQL</li>
+      <li><img src="/stack/firebase.svg" width="44" height="44" loading="lazy" alt="">Firebase</li>
+      <li><img src="/stack/python.svg" width="44" height="44" loading="lazy" alt="">Python</li>
+      <li><img src="/stack/flutter.svg" width="44" height="44" loading="lazy" alt="">Flutter</li>
+      <li><img src="/stack/dart.svg" width="44" height="44" loading="lazy" alt="">Dart</li>
+      <li><img src="/stack/electron.svg" width="44" height="44" loading="lazy" alt="" class="inv">Electron</li>
+      <li><img src="/stack/threejs.svg" width="44" height="44" loading="lazy" alt="" class="inv">Three.js</li>
+      <li><img src="/stack/docker.svg" width="44" height="44" loading="lazy" alt="">Docker</li>
+      <li><img src="/stack/linux.webp" width="44" height="44" loading="lazy" alt="">Linux</li>
+      <li><img src="/stack/figma.svg" width="44" height="44" loading="lazy" alt="">Figma</li>
+    </ul>
+  </section>
+
+  <section id="now" class="band">
+    <h2 data-es="En qué estoy trabajando">What I’m working on</h2>
+    <div class="loomin">
+      <div>
+        <h3>Loomin</h3>
+        <p class="lead" data-es="Un CRM con agentes de IA. Conectas tus redes sociales en 10 minutos, el agente atiende a tus clientes y cobra con CoDi.">A CRM with AI agents. You connect your social networks in 10 minutes. The agent answers your customers and gets you paid with CoDi.</p>
+        <p data-es="Nació de Octasuite, mi primer SaaS con muchos módulos conectados. Estamos en lanzamiento con los primeros clientes, y lo llevamos a un hackathon en México en 2026.">It was born from Octasuite, my first SaaS with many connected modules. We are launching now with our first customers, and we took it to a hackathon in Mexico in 2026.</p>
+        <ul class="status">
+          <li data-es="Beta cerrada">Closed beta</li>
+          <li data-es="Lista de espera cerrada">Waitlist closed</li>
+        </ul>
+      </div>
+      <a class="play" href="https://www.youtube.com/watch?v=U2A6HetQzeg" data-video="U2A6HetQzeg" data-wide data-title="Loomin Hackathon 2026">
+        <img src="/work/loomin.webp" width="1280" height="720" loading="lazy" alt="Loomin demo: a customer orders food in a chat and the agent answers" data-es-alt="Demo de Loomin: un cliente pide comida en un chat y el agente le contesta">
+        <span data-es="Ver el demo">Watch the demo</span>
+      </a>
+    </div>
+    <div class="puppeter">
+      <div>
+        <h3>Puppeter</h3>
+        <p class="lead" data-es="Mi estudio de escritorio para hacer videos animados pidiéndoselos a Claude.">My desktop studio to make animated videos by asking Claude.</p>
+        <p data-es="Crea personajes 3D desde una imagen, los anima, dirige las escenas, pone voces y música, y exporta el video en tu compu. Le enseñé los 12 principios de la animación. El gato de esta página y sus estilos de dibujo vienen de ahí.">It creates 3D characters from one image, animates them, directs the scenes, adds voices and music, and exports the video on your computer. I taught it the 12 principles of animation. The cat on this page and his drawing styles come from it.</p>
+        <p class="stack">Electron, React, TypeScript, Three.js, Remotion, Claude API</p>
+      </div>
+      <div class="screens">
+        <img class="drift" src="/work/puppeter-1.webp" width="1600" height="852" loading="lazy" alt="Puppeter: the scene director with the Lake Natron episode" data-es-alt="Puppeter: el director de escenas con el episodio del Lago Natrón">
+        <img class="drift more" src="/work/puppeter-2.webp" width="1500" height="939" loading="lazy" alt="Puppeter: the timeline with 3D, Remotion and voice layers, and the chat with Claude" data-es-alt="Puppeter: la línea de tiempo con capas 3D, Remotion y voz, y el chat con Claude">
+      </div>
+    </div>
+    <div class="select">
+      <div class="pick">
+        <h3 data-es="Elige un personaje">Choose a character</h3>
+        <p data-es="Todos salieron de Puppeter: de una imagen a un modelo 3D que se mueve. Bloki fue el primero y lo dejé con sus errores: gíralo y mira su espalda.">They all came out of Puppeter: from one image to a 3D model that moves. Bloki was the first one, and I kept his errors: turn him and look at his back.</p>
+        <div class="roster" role="group" aria-label="Characters" data-es-label="Personajes">
+          <button type="button" data-char="bloki" aria-pressed="true"><img src="/characters/bloki.webp" width="240" height="240" loading="lazy" alt="">Bloki</button>
+          <button type="button" data-char="gatsi" aria-pressed="false"><img src="/characters/gatsi.webp" width="240" height="240" loading="lazy" alt="">Gato</button>
+          <button type="button" data-char="pepo" aria-pressed="false"><img src="/characters/pepo.webp" width="240" height="240" loading="lazy" alt="">Pepo</button>
+          <button type="button" data-char="doge" aria-pressed="false"><img src="/characters/doge.webp" width="240" height="240" loading="lazy" alt="">Doge</button>
+          <button type="button" data-char="lobezno" aria-pressed="false"><img src="/characters/lobezno.webp" width="240" height="240" loading="lazy" alt="">Lobezno</button>
+          <button type="button" data-char="sophi" aria-pressed="false"><img src="/characters/sophi.webp" width="240" height="240" loading="lazy" alt="">Sophi</button>
+          <button type="button" data-char="cr7" aria-pressed="false"><img src="/characters/cr7.webp" width="240" height="240" loading="lazy" alt="">CR7</button>
+        </div>
+      </div>
+      <div class="arena" data-who="bloki" role="img" aria-label="3D character. Drag to turn it." data-es-label="Personaje 3D. Arrástralo para girarlo.">
+        <b class="who" aria-hidden="true">Bloki</b>
+        <img src="/characters/bloki-full.webp" width="900" height="1000" loading="lazy" alt="">
+        <canvas aria-hidden="true"></canvas>
+        <em class="tag" data-es="Primer modelo, con todo y errores">First model, errors included</em>
+        <span data-es="Arrastra para girar">Drag to turn</span>
+      </div>
+      <figure class="first">
+        <video src="/bloki.mp4" poster="/characters/bloki-poster.webp" width="720" height="1280" controls playsinline preload="none"></video>
+        <figcaption data-es="El primer video que renderizó Puppeter">The first video Puppeter rendered</figcaption>
+      </figure>
+    </div>
+    <div class="users">
+      <div>
+        <h3 data-es="Otro canal ya lo usa">Another channel already uses it</h3>
+        <p data-es="No Entres al Server, un canal de historias de terror, hace sus shorts con Puppeter. Así lo estoy probando: con un usuario real y videos publicados.">No Entres al Server, a channel of horror stories, makes its shorts with Puppeter. This is how I test it: with a real user and published videos.</p>
+        <a class="link" href="https://www.youtube.com/@NoEntresalServer/shorts" data-es="Ver su canal">See their channel</a>
+      </div>
+      <ul class="shorts four">
+        <li><a href="https://www.youtube.com/shorts/xa381t4FfYY" data-video="xa381t4FfYY" data-title="Este hombre rompió las reglas"><img src="/shorts/xa381t4FfYY.webp" width="268" height="480" loading="lazy" alt=""><span data-es="Este hombre rompió las reglas">This man broke the rules</span></a></li>
+        <li><a href="https://www.youtube.com/shorts/s44iBJiZCrk" data-video="s44iBJiZCrk" data-title="Lo que le sucedió a los servidores de Minecraft"><img src="/shorts/s44iBJiZCrk.webp" width="268" height="480" loading="lazy" alt=""><span data-es="Lo que le sucedió a los servidores de Minecraft">What happened to the Minecraft servers</span></a></li>
+        <li><a href="https://www.youtube.com/shorts/occ0-sjHnCY" data-video="occ0-sjHnCY" data-title="Una palabra frenó un robo de casi $1,000 millones"><img src="/shorts/occ0-sjHnCY.webp" width="268" height="480" loading="lazy" alt=""><span data-es="Una palabra frenó un robo de casi $1,000 millones">One word stopped a robbery of almost $1,000 million</span></a></li>
+        <li><a href="https://www.youtube.com/shorts/JJxO5IdTU_Y" data-video="JJxO5IdTU_Y" data-title="3 historias donde la IA se descontroló"><img src="/shorts/JJxO5IdTU_Y.webp" width="268" height="480" loading="lazy" alt=""><span data-es="3 historias donde la IA se descontroló">3 stories where AI got out of control</span></a></li>
+      </ul>
+    </div>
+    <div class="soon">
+      <h3>Trato</h3>
+      <p data-es="Una proptech para México. Ayuda a rentar, vender y conectar a las personas con inmuebles.">A proptech for Mexico. It helps people rent, sell and find properties.</p>
+      <b data-es="Próximamente">Coming soon</b>
+    </div>
+  </section>
+
+  <section id="channel" class="channel">
+    <div class="banner"><img src="/banner.webp" width="1707" height="282" loading="lazy" alt="Expediente Gato"></div>
+    <div class="band">
+      <div class="intro">
+        <img src="/avatar.webp" width="400" height="400" loading="lazy" alt="">
+        <div>
+          <h2 data-es="El gato también tiene su canal">The cat has his own channel too</h2>
+          <p class="lead" data-es="Ex-godín de día, detective de lo inexplicable de noche. Hago los episodios con Puppeter.">Former office worker by day, detective of strange things by night. I make the episodes with Puppeter.</p>
+          <a class="btn" href="https://www.youtube.com/@expediente-gato/shorts" data-es="Ver el canal en YouTube">See the channel on YouTube</a>
+        </div>
+      </div>
+      <ul class="shorts">
+        <li><a href="https://www.youtube.com/shorts/HqkgFFrtOpU" data-video="HqkgFFrtOpU" data-title="El lago que convierte animales en piedra"><img src="/shorts/HqkgFFrtOpU.webp" width="268" height="480" loading="lazy" alt=""><span data-es="El lago que convierte animales en piedra">The lake that turns animals into stone</span></a></li>
+        <li><a href="https://www.youtube.com/shorts/s0NRrw_JQUw" data-video="s0NRrw_JQUw" data-title="La señal de 72 segundos que vino del espacio profundo"><img src="/shorts/s0NRrw_JQUw.webp" width="268" height="480" loading="lazy" alt=""><span data-es="La señal de 72 segundos que vino del espacio profundo">The 72-second signal from deep space</span></a></li>
+        <li><a href="https://www.youtube.com/shorts/69FtjoSH5l8" data-video="69FtjoSH5l8" data-title="El Leviatán, la bestia marina colosal"><img src="/shorts/69FtjoSH5l8.webp" width="268" height="480" loading="lazy" alt=""><span data-es="El Leviatán, la bestia marina colosal">The Leviathan, the giant sea beast</span></a></li>
+        <li><a href="https://www.youtube.com/shorts/SPY7r7z2XQ4" data-video="SPY7r7z2XQ4" data-title="La estación de radio fantasma que transmite desde hace 40 años"><img src="/shorts/SPY7r7z2XQ4.webp" width="268" height="480" loading="lazy" alt=""><span data-es="La estación de radio fantasma que transmite desde hace 40 años">The ghost radio station, on air for 40 years</span></a></li>
+        <li><a href="https://www.youtube.com/shorts/NfiQOfYSBFU" data-video="NfiQOfYSBFU" data-title="El rugido submarino más fuerte jamás grabado"><img src="/shorts/NfiQOfYSBFU.webp" width="268" height="480" loading="lazy" alt=""><span data-es="El rugido submarino más fuerte jamás grabado">The loudest sound ever recorded under the sea</span></a></li>
+        <li><a href="https://www.youtube.com/shorts/wyOuPhatiqI" data-video="wyOuPhatiqI" data-title="El lugar real detrás de la foto de los Backrooms"><img src="/shorts/wyOuPhatiqI.webp" width="268" height="480" loading="lazy" alt=""><span data-es="El lugar real detrás de la foto de los Backrooms">The real place behind the Backrooms photo</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="about" class="band about">
+    <img src="/tony.webp" width="460" height="460" loading="lazy" alt="Tony, with glasses, a beard and a black Octasuite hoodie" data-es-alt="Tony, con lentes, barba y sudadera negra de Octasuite">
+    <div>
+      <h2 data-es="Inquieto y persistente">Restless and persistent</h2>
+      <p data-es="Empecé en una fábrica, no en una computadora. En 2020, en plena pandemia, aprendí a programar por mi cuenta en Codecademy y conseguí mis primeros clientes.">I started in a factory, not at a computer. In 2020, during the pandemic, I learned to code alone with Codecademy and found my first clients.</p>
+      <p data-es="Desde entonces no he parado: bootcamps, hackathones, startups, agencias y salones de clase. Me gusta tomar una idea desde cero y llevarla hasta que alguien paga por ella.">I haven’t stopped since then: bootcamps, hackathons, startups, agencies and classrooms. I like to take an idea from zero to the day someone pays for it.</p>
+      <p data-es="Enseñar es mi otra pasión. Mis alumnos han participado conmigo en concursos locales de innovación. Y llevo 10 años como voluntario en Una Vida, Una Historia.">Teaching is my other passion. My students and I have entered local innovation contests together. I have also been a volunteer at Una Vida, Una Historia for 10 years.</p>
+    </div>
+  </section>
+
+  <section id="path" class="band path">
+    <div class="walker" aria-hidden="true">
+      <div class="year">2016</div>
+      <i class="moon"></i>
+      <div class="woods"><i class="far" data-rate=".12" data-tile="800"></i><i class="near" data-rate=".3" data-tile="1000"></i></div>
+      <div class="stage"><img src="/cat.webp" alt="" width="900" height="1000"><canvas></canvas></div>
+    </div>
+    <div>
+      <h2 data-es="De la fábrica a fundar productos">From the factory floor to founder</h2>
+      <p class="lead" data-es="Diez años. Baja y el gato los camina contigo.">Ten years. Scroll, and the cat walks them with you.</p>
+      <ol class="steps">
+        <li data-year="2016">
+          <h3>Corning</h3>
+          <p class="role" data-es="Materialista, luego técnico de Lean Manufacturing · 2016–2018">Material handler, then Lean Manufacturing technician · 2016–2018</p>
+          <p data-es="Mi primer trabajo profesional. Primero surtía materiales a las líneas; después medía tiempos y resolvía problemas de producción. Me certifiqué como Green Belt y Six Sigma Black Belt.">My first professional job. First I supplied materials to the lines. Then I measured times and solved production problems. I got my Green Belt and Six Sigma Black Belt certificates.</p>
+        </li>
+        <li data-year="2018">
+          <h3>CICADE Reynosa</h3>
+          <p class="role" data-es="Coordinador de incubadora e instructor · 2018–2020">Incubator coordinator and instructor · 2018–2020</p>
+          <p data-es="Coordiné la primera incubadora de negocios de mi ciudad. Capacitamos a 373 emprendedores y representamos al estado en la Semana Nacional del Emprendedor. Aquí di mis primeras clases.">I ran the first business incubator in my city. We trained 373 entrepreneurs and represented our state at National Entrepreneur Week. I taught my first classes here.</p>
+        </li>
+        <li data-year="2020">
+          <h3 data-es="La parte oscura">The dark part</h3>
+          <p class="role" data-es="Autodidacta y freelance · 2020–2021">Self-taught freelancer · 2020–2021</p>
+          <p data-es="Pandemia, Codecademy y aprender por mi cuenta. Hice mis primeras webs para empresas locales e impartí un curso de WordPress.">Pandemic, Codecademy and learning alone. I made my first websites for local companies and taught a WordPress course.</p>
+        </li>
+        <li data-year="2021">
+          <h3>Bym Group</h3>
+          <p class="role" data-es="Miembro fundador · 2021–2022">Founding member · 2021–2022</p>
+          <p data-es="Implementé plataformas de aprendizaje en línea con Moodle y WordPress, y capacitamos a 15 abogados a distancia.">I set up online learning platforms with Moodle and WordPress, and we trained 15 lawyers online.</p>
+        </li>
+        <li data-year="2022">
+          <h3>LarnU</h3>
+          <p class="role" data-es="Bootcamp full stack · 2022">Full stack bootcamp · 2022</p>
+          <p data-es="Cuatro meses intensivos con PostgreSQL, Express, React y Node. Ese año fuimos finalistas en un hackathon de Ucamp, con una plataforma de capacitación para personas con discapacidad visual.">Four intense months with PostgreSQL, Express, React and Node. That year we were finalists at a Ucamp hackathon, with a training platform for people with visual disabilities.</p>
+        </li>
+        <li data-year="2023">
+          <h3>Universidad Tamaulipeca</h3>
+          <p class="role" data-es="Coordinador del centro de negocios · 2023–2024">Business center coordinator · 2023–2024</p>
+          <p data-es="Ayudé a crear un departamento desde cero y hacerlo rentable. Un proyecto con USICAMM, de la propuesta al desarrollo, capacitó a más de 1,500 maestros del estado y superó el ingreso esperado.">I helped create a department from zero and make it profitable. One project with USICAMM, from proposal to development, trained more than 1,500 teachers in the state and earned more than we expected.</p>
+        </li>
+        <li data-year="2023">
+          <h3>LaborCamp</h3>
+          <p class="role" data-es="3.er lugar en el hackathon Hackeando Brechas · 2023">3rd place at the Hackeando Brechas hackathon · 2023</p>
+          <p data-es="Una plataforma para encontrar oportunidades de trabajo y aprender. La hicimos en equipo para el hackathon de Ucamp y Globant.">A platform to find job opportunities and learn. We made it as a team for the hackathon by Ucamp and Globant.</p>
+        </li>
+        <li data-year="2024">
+          <h3>Nexus Marketing</h3>
+          <p class="role" data-es="Consultor de desarrollo web · 2024–2025">Web development consultant · 2024–2025</p>
+          <p data-es="Hice sitios y productos para agencias locales. Aquí construí mi primer agente de IA. Fue un desastre, jaja, pero así aprendí RAG y vectores.">I made websites and products for local agencies. I built my first AI agent here. It was a disaster, haha, but that is how I learned RAG and vectors.</p>
+        </li>
+        <li data-year="2025">
+          <h3>EMEFEST + CheersChat</h3>
+          <p class="role" data-es="Cofundador · Desarrollador front-end · 2025">Co-founder · Front-end developer · 2025</p>
+          <p data-es="EMEFEST: cofundé un evento de marketing y emprendimiento en el centro de convenciones de mi ciudad, y creé su plataforma. CheersChat: diseñé y programé una app para descubrir lugares y conocer gente.">EMEFEST: I co-founded a marketing and business event in my city’s convention center, and I built its platform. CheersChat: I designed and coded an app to find local places and meet people.</p>
+        </li>
+        <li data-year="2026">
+          <h3>Magnar.ai</h3>
+          <p class="role" data-es="Desarrollador de scrapers, contratista · 2026, actual">Scraper developer, contractor · 2026, current</p>
+          <p data-es="Más de 100 sistemas automatizados que extraen información de México, Brasil, Argentina, Colombia, Ecuador y más países, con Node, Axios y Puppeteer.">More than 100 automated systems that collect data from Mexico, Brazil, Argentina, Colombia, Ecuador and other countries, with Node, Axios and Puppeteer.</p>
+        </li>
+        <li data-year="2026">
+          <h3>Universidad Frontera Norte</h3>
+          <p class="role" data-es="Profesor de desarrollo de software · 2026, actual">Software development teacher · 2026, current</p>
+          <p data-es="Doy clases a estudiantes de sistemas, industrial y logística: desde bases de datos hasta desarrollo de software.">I teach students of systems, industrial engineering and logistics, from databases to software development.</p>
+          <p data-es="Llevé Bob Shell de IBM al aula y participé con un alumno en ExpoCiencias Tamaulipas.">I brought IBM’s Bob Shell to the classroom, and took part in ExpoCiencias Tamaulipas with a student.</p>
+          <a class="link" href="#classroom" data-es="Ver qué hicimos">See what we made</a>
+        </li>
+        <li data-year="2026">
+          <h3>CICADE International, Texas</h3>
+          <p class="role" data-es="Coordinador de tecnología e instructor, remoto · 2026, actual">Technology coordinator and instructor, remote · 2026, current</p>
+          <p data-es="Cuido la seguridad y la infraestructura tecnológica de una incubadora de negocios en Texas, que ha colaborado con COSTEP.">I take care of security and technology infrastructure for a business incubator in Texas. It has worked with COSTEP.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="classroom" class="band split">
+    <div>
+      <h2 data-es="IA en mi salón de clases">AI in my classroom</h2>
+      <p class="lead" data-es="Un alumno, una semana y Bob Shell de IBM. El proyecto llegó a la fase regional de ExpoCiencias Tamaulipas 2026.">One student, one week and IBM’s Bob Shell. The project went to the regional phase of ExpoCiencias Tamaulipas 2026.</p>
+    </div>
+    <article class="post">
+      <header>
+        <img src="/tony.webp" width="460" height="460" loading="lazy" alt="">
+        <div>
+          <b>Antonio Rodríguez Avilés</b>
+          <span data-es="Profesor en Universidad Frontera Norte">Teacher at Universidad Frontera Norte</span>
+          <span data-es="Junio de 2026 · Resumen de mi publicación">June 2026 · Summary of my post</span>
+        </div>
+        <svg viewBox="0 0 24 24" role="img" aria-label="LinkedIn"><rect width="24" height="24" rx="3"/><path d="M4.2 9.3h3v10h-3zM5.7 4.4a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5M9.4 9.3h2.9v1.4c.5-.9 1.5-1.7 3-1.7 3.100 0 3.900 2 3.900 4.700v5.600h-3v-5c0-1.300-.2-2.700-1.800-2.700s-2 1.300-2 2.600v5.100h-3z"/></svg>
+      </header>
+      <div class="say">
+        <p data-es="Teníamos una semana para construir un prototipo. En el aula usamos IBM Bob y creamos unas 10 veces más rápido.">We had one week to build a prototype. In class we used IBM Bob, and we created about 10 times faster.</p>
+        <p data-es="Mi alumno hizo una SuperApp ciudadana: alertas, rutas de transporte y reportes con foto o voz. Un agente de IA responde, también por teléfono, y un dashboard muestra qué zonas necesitan atención por baches, fugas o luminarias.">My student made a SuperApp for citizens: alerts, transport routes, and reports with a photo or your voice. An AI agent answers, also by phone, and a dashboard shows which areas need help with holes in the street, water leaks or broken lights.</p>
+        <p data-es="Con 1 dólar, el agente responde unas 40,000 consultas. Gracias a CETIEM S.C. por los recursos.">With 1 dollar, the agent answers about 40,000 questions. Thank you to CETIEM S.C. for the resources.</p>
+        <p class="tags">#SmartCities #RAG #IBMBOB #ExpoCienciasTamaulipas</p>
+      </div>
+      <div class="pics">
+        <a href="https://www.linkedin.com/posts/antoniora-me_smartcities-inteligenciaartificial-desarrollolocal-ugcPost-7468382125164081152-TmIU/"><img src="/bob1.jpg" width="1280" height="960" loading="lazy" alt="My classroom, with Bob Shell on the big screen" data-es-alt="Mi salón, con Bob Shell en la pantalla grande"></a>
+        <a href="https://www.linkedin.com/posts/antoniora-me_smartcities-inteligenciaartificial-desarrollolocal-ugcPost-7468382125164081152-TmIU/"><img src="/bob4.jpg" width="1280" height="960" loading="lazy" alt="The app on a phone: ask by text or by voice" data-es-alt="La app en un celular: pregunta con texto o con voz"></a>
+        <a href="https://www.linkedin.com/posts/antoniora-me_smartcities-inteligenciaartificial-desarrollolocal-ugcPost-7468382125164081152-TmIU/"><img src="/bob5.jpg" width="1280" height="605" loading="lazy" alt="Map of Reynosa with reports by neighborhood, and the agent" data-es-alt="Mapa de Reynosa con reportes por colonia, y el agente"></a>
+        <a href="https://www.linkedin.com/posts/antoniora-me_smartcities-inteligenciaartificial-desarrollolocal-ugcPost-7468382125164081152-TmIU/"><img src="/bob3.jpg" width="800" height="1066" loading="lazy" alt="My certificate from ExpoCiencias Tamaulipas 2026, regional phase" data-es-alt="Mi constancia de ExpoCiencias Tamaulipas 2026, fase regional"></a>
+        <a href="https://www.linkedin.com/posts/antoniora-me_smartcities-inteligenciaartificial-desarrollolocal-ugcPost-7468382125164081152-TmIU/" data-more="+4"><img src="/bob8.jpg" width="1280" height="609" loading="lazy" alt="Dashboard with the reports of the city" data-es-alt="Dashboard con los reportes de la ciudad"></a>
+        <a href="https://www.linkedin.com/posts/antoniora-me_smartcities-inteligenciaartificial-desarrollolocal-ugcPost-7468382125164081152-TmIU/" hidden><img src="/bob2.jpg" width="1280" height="960" loading="lazy" alt="The event, at Universidad Tecnológica de Tamaulipas Norte" data-es-alt="El evento, en la Universidad Tecnológica de Tamaulipas Norte"></a>
+        <a href="https://www.linkedin.com/posts/antoniora-me_smartcities-inteligenciaartificial-desarrollolocal-ugcPost-7468382125164081152-TmIU/" hidden><img src="/bob6.jpg" width="1280" height="604" loading="lazy" alt="Heat map: the areas with more reports" data-es-alt="Mapa de calor: las zonas con más reportes"></a>
+        <a href="https://www.linkedin.com/posts/antoniora-me_smartcities-inteligenciaartificial-desarrollolocal-ugcPost-7468382125164081152-TmIU/" hidden><img src="/bob7.jpg" width="1280" height="607" loading="lazy" alt="Transport routes on the map" data-es-alt="Rutas de transporte en el mapa"></a>
+        <a href="https://www.linkedin.com/posts/antoniora-me_smartcities-inteligenciaartificial-desarrollolocal-ugcPost-7468382125164081152-TmIU/" hidden><img src="/bob9.jpg" width="1280" height="819" loading="lazy" alt="Tests of the agent: quality, speed and cost" data-es-alt="Pruebas del agente: calidad, velocidad y costo"></a>
+      </div>
+      <a class="go" href="https://www.linkedin.com/posts/antoniora-me_smartcities-inteligenciaartificial-desarrollolocal-ugcPost-7468382125164081152-TmIU/" data-es="Ver la publicación en LinkedIn">See the post on LinkedIn</a>
+    </article>
+  </section>
+
+  <section id="emefest" class="band emefest">
+    <div class="split">
+      <h2 data-es="Un evento desde cero, en mi ciudad">An event from zero, in my city</h2>
+      <div>
+        <p class="lead" data-es="EMEFEST unió marketing y emprendimiento en el centro de convenciones de Reynosa, el 24 y 25 de octubre de 2025.">EMEFEST brought marketing and business together in Reynosa’s convention center, on October 24 and 25, 2025.</p>
+        <p data-es="Soy uno de los fundadores y creé la plataforma de esa primera edición: itinerario, mapa interactivo, stands virtuales y recompensas. Fue una locura, en el buen sentido.">I am one of the founders, and I built the platform for that first edition: schedule, interactive map, virtual stands and rewards. It was crazy, in a good way.</p>
+      </div>
+    </div>
+    <ul class="shorts reels">
+      <li><a href="https://www.facebook.com/reel/1152236156457763" data-embed="https://www.facebook.com/plugins/video.php?show_text=false&amp;autoplay=true&amp;href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1152236156457763" data-title="Hackathon EMEFEST 2025"><img src="/work/reel-1.webp" width="480" height="852" loading="lazy" alt=""><span data-es="El hackathon">The hackathon</span></a></li>
+      <li><a href="https://www.facebook.com/reel/802371409377291"><img src="/work/reel-2.webp" width="480" height="852" loading="lazy" alt=""><span data-es="La primera edición (en Facebook)">The first edition (on Facebook)</span></a></li>
+      <li><a href="https://www.facebook.com/reel/2194583351020179"><img src="/work/reel-3.webp" width="480" height="852" loading="lazy" alt=""><span data-es="El cierre y los agradecimientos (en Facebook)">The end and the thank-yous (on Facebook)</span></a></li>
+      <li class="site"><a href="https://emefest.vercel.app/"><img src="/work/emefest.webp" width="1100" height="1000" loading="lazy" alt=""><span data-es="La plataforma de 2025, todavía en línea">The 2025 platform, still online</span></a></li>
+    </ul>
+  </section>
+
+  <section id="projects" class="band">
+    <h2 data-es="Otras cosas que construí">Other things I built</h2>
+    <ul class="work">
+      <li class="money"><a href="https://moneychat-flame.vercel.app/">
+        <img src="/work/money.webp" width="1100" height="727" loading="lazy" alt="Money Chat: three phones with a chat, a balance and a payment" data-es-alt="Money Chat: tres celulares con un chat, un saldo y un pago">
+        <span class="txt"><b>Money Chat</b><span data-es="Envía y pide dinero desde un chat cifrado, sobre la red Stellar. Uno de los 50 productos creados en el bootcamp BAF de Stellar en Latinoamérica.">Send and ask for money in an encrypted chat, on the Stellar network. One of the 50 products created in Stellar’s BAF bootcamp in Latin America.</span></span></a></li>
+      <li><a href="https://buen-gusto.vercel.app/"><span class="shot"><img src="/work/buengusto.webp" width="900" height="563" loading="lazy" alt=""></span><b>Buen Gusto</b><span data-es="App de comida a domicilio para un restaurante de Reynosa. Activa hoy">Food delivery app for a restaurant in Reynosa. Active now</span></a></li>
+      <li><a href="https://themercadodistrict.vercel.app/"><span class="shot"><img src="/work/mercado.webp" width="900" height="563" loading="lazy" alt=""></span><b>Mercado District</b><span data-es="Un food hall en McAllen, Texas. Cliente real">A food hall in McAllen, Texas. Real client</span></a></li>
+      <li><a href="https://comexia-mx.vercel.app/"><span class="shot"><img src="/work/comexia.webp" width="900" height="563" loading="lazy" alt=""></span><b>Comexia</b><span data-es="Plataforma B2B para proveedores y compradores en México">B2B marketplace for suppliers and buyers in Mexico</span></a></li>
+      <li><a href="https://www.youtube.com/watch?v=iV9xeYhw_kI" data-video="iV9xeYhw_kI" data-wide data-title="Wordable demo"><span class="shot"><img src="/work/wordable.webp" width="900" height="563" loading="lazy" alt=""></span><b>Wordable</b><span data-es="Aprende idiomas con IA. La empecé cuando arrancó el boom">Learn languages with AI. I started it when the AI boom began</span></a></li>
+      <li class="text"><a href="https://www.behance.net/gallery/125447657/JOBBi-Web-App-to-find-a-job-UXUI"><b>JOBBi</b><span data-es="También diseño. UX/UI de una web app para encontrar trabajo, en Behance">I design too. UX/UI for a web app to find a job, on Behance</span></a></li>
+    </ul>
+  </section>
+
+  <section id="proof" class="band">
+    <h2 data-es="Habilidades y estudios">Skills and studies</h2>
+    <div class="facts">
+      <div>
+        <h3 data-es="Lo que sé hacer">What I can do</h3>
+        <ul>
+          <li data-es="Web scraping y automatización">Web scraping and automation</li>
+          <li data-es="Flujos y agentes de IA">AI workflows and agents</li>
+          <li data-es="Desarrollo full stack, web y móvil">Full stack development, web and mobile</li>
+          <li>Testing</li>
+          <li data-es="Diseño UX/UI">UX/UI design</li>
+          <li data-es="Enseñar">Teaching</li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-es="Estudios">Education</h3>
+        <ul>
+          <li data-es="Maestría en Tecnología Educativa, Utel">Master’s in Educational Technology, Utel</li>
+          <li data-es="Ingeniería Industrial y Administración, Utel">Industrial Engineering and Management, Utel</li>
+          <li>Full Stack Developer, LarnU</li>
+          <li data-es="Programa Kauffman FastTrac para fundadores">Kauffman FastTrac program for founders</li>
+          <li data-es="Técnico en sistemas informáticos, Inttelmex IT">Computer systems technician, Inttelmex IT</li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-es="Certificaciones">Certificates</h3>
+        <ul>
+          <li>Build an AI Agent, IBM</li>
+          <li>Make Agentic AI Work for You, IBM</li>
+          <li data-es="Análisis de Datos, Google">Data Analytics, Google</li>
+          <li data-es="Fundamentos de Ciberseguridad, Accenture">Cybersecurity Fundamentals, Accenture</li>
+          <li data-es="Hacking ético, LarnU">Ethical Hacking, LarnU</li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-es="Idiomas y comunidad">Languages and community</h3>
+        <ul>
+          <li data-es="Español, nativo">Spanish, native</li>
+          <li data-es="Inglés, B1">English, B1</li>
+          <li data-es="Miembro de BAF, Stellar">BAF member, Stellar</li>
+          <li data-es="Miembro fundador del capítulo IISE #678">Founding member, IISE chapter #678</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="band contact">
+    <div>
+    <h2 data-es="¿Tienes una idea? Vamos a construirla.">Do you have an idea? Let’s build it.</h2>
+    <a class="mail" href="mailto:antonioraweb@gmail.com">antonioraweb@gmail.com</a>
+    <p><a class="link" href="https://github.com/T0ny-dev">GitHub</a><a class="link" href="https://www.youtube.com/@expediente-gato">YouTube</a></p>
+    <p><a class="btn" href="/Antonio-Rodriguez-CV-EN.pdf" download>CV in English (PDF)</a><a class="btn" href="/Antonio-Rodriguez-CV-ES.pdf" download lang="es">CV en español (PDF)</a></p>
+    </div>
+    <a class="post me" href="https://www.linkedin.com/in/antoniora-me/">
+      <i aria-hidden="true"></i>
+      <img src="/tony.webp" width="460" height="460" loading="lazy" alt="">
+      <svg viewBox="0 0 24 24" role="img" aria-label="LinkedIn"><rect width="24" height="24" rx="3"/><path d="M4.2 9.3h3v10h-3zM5.7 4.4a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5M9.4 9.3h2.9v1.4c.5-.9 1.5-1.7 3-1.7 3.100 0 3.900 2 3.900 4.700v5.600h-3v-5c0-1.300-.2-2.700-1.800-2.700s-2 1.300-2 2.600v5.100h-3z"/></svg>
+      <b>Antonio Rodríguez Avilés</b>
+      <span data-es="Desarrollador full stack, web scraping e IA">Full stack developer, web scraping and AI</span>
+      <span class="dim" data-es="Reynosa, México">Reynosa, Mexico</span>
+      <span class="go" data-es="Ver mi perfil en LinkedIn">See my LinkedIn profile</span>
+    </a>
+  </section>
+</main>
+
+<footer>
+  <div class="desk"><img src="/anima.gif" width="1000" height="300" loading="lazy" alt="Pixel art: a bearded developer works at his desk, with a dog, an aquarium and a board full of notes" data-es-alt="Pixel art: un desarrollador con barba trabaja en su escritorio, con un perro, un acuario y un pizarrón lleno de notas"></div>
+  <div class="foot">
+    <button id="lamp" type="button">Turn on the light</button>
+    <p data-es="Reynosa, México. Pixel art de @brunopixels.">Reynosa, Mexico. Pixel art by @brunopixels.</p>
+  </div>
+</footer>
+<dialog id="player" aria-label="Video">
+  <button id="close" type="button" data-es="Cerrar">Close</button>
+  <iframe id="frame" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen"></iframe>
+</dialog>
+<dialog id="photos" aria-label="Photos" data-es-label="Fotos">
+  <button class="shut" type="button" data-es="Cerrar">Close</button>
+  <img src="data:," alt="">
+  <p></p>
+  <div><button class="prev" type="button" data-es="Anterior">Previous</button><span></span><button class="next" type="button" data-es="Siguiente">Next</button></div>
+</dialog>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

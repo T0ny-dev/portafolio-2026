@@ -1,0 +1,3252 @@
+{
+  "id": "char_5566oda",
+  "name": "gato",
+  "rig": "humanoide-v2",
+  "look": {
+    "species": "humano",
+    "clothed": true,
+    "build": "normal",
+    "muzzle": "#F1D7BE",
+    "belly": false,
+    "nose": "#3B2418",
+    "cheeks": 0,
+    "accessory": "ninguno",
+    "accessoryColor": "#7FA7C9",
+    "accessoryColor2": "#F4F4F6",
+    "lowPoly": false,
+    "style": "maniqui",
+    "skin": "#A1A1AA",
+    "shirt": "#A1A1AA",
+    "pants": "#A1A1AA",
+    "shoes": "#71717A",
+    "hair": "#3F3F46",
+    "eyes": "#18181B",
+    "hairStyle": "calvo",
+    "sleeves": "largas",
+    "patterns": {
+      "camisa": "liso",
+      "pantalon": "liso",
+      "pelo": "pelo"
+    },
+    "roughness": 0.55
+  },
+  "proportions": {
+    "cabeza": 1.15,
+    "torso": 1,
+    "brazos": 1,
+    "piernas": 1
+  },
+  "poses": {
+    "Idle": {
+      "rot": {
+        "hombroIzq": [
+          0,
+          0,
+          -0.12
+        ],
+        "hombroDer": [
+          0,
+          0,
+          0.12
+        ],
+        "codoIzq": [
+          -0.12,
+          0,
+          0
+        ],
+        "codoDer": [
+          -0.12,
+          0,
+          0
+        ]
+      }
+    },
+    "T-Pose": {
+      "rot": {
+        "hombroIzq": [
+          0,
+          0,
+          -1.55
+        ],
+        "hombroDer": [
+          0,
+          0,
+          1.55
+        ]
+      }
+    },
+    "A-Pose": {
+      "rot": {
+        "hombroIzq": [
+          0,
+          0,
+          -0.75
+        ],
+        "hombroDer": [
+          0,
+          0,
+          0.75
+        ]
+      }
+    },
+    "Saludo": {
+      "rot": {
+        "hombroIzq": [
+          0,
+          0,
+          -0.12
+        ],
+        "hombroDer": [
+          0,
+          0,
+          2.5
+        ],
+        "codoIzq": [
+          -0.12,
+          0,
+          0
+        ],
+        "codoDer": [
+          -0.5,
+          0,
+          0
+        ],
+        "manoDer": [
+          0,
+          0,
+          0.3
+        ],
+        "cabeza": [
+          0,
+          0,
+          -0.1
+        ]
+      }
+    },
+    "Sorpresa": {
+      "rot": {
+        "hombroIzq": [
+          -0.4,
+          0,
+          -2.3
+        ],
+        "hombroDer": [
+          -0.4,
+          0,
+          2.3
+        ],
+        "codoIzq": [
+          -0.6,
+          0,
+          0
+        ],
+        "codoDer": [
+          -0.6,
+          0,
+          0
+        ],
+        "cabeza": [
+          -0.15,
+          0,
+          0
+        ],
+        "pecho": [
+          -0.1,
+          0,
+          0
+        ]
+      }
+    },
+    "Señalar": {
+      "rot": {
+        "hombroIzq": [
+          0,
+          0,
+          -0.12
+        ],
+        "hombroDer": [
+          -1.45,
+          0.1,
+          0.15
+        ],
+        "codoIzq": [
+          -0.12,
+          0,
+          0
+        ],
+        "codoDer": [
+          -0.05,
+          0,
+          0
+        ],
+        "cabeza": [
+          0,
+          -0.25,
+          0
+        ],
+        "pecho": [
+          0,
+          -0.15,
+          0
+        ]
+      }
+    },
+    "Pensar": {
+      "rot": {
+        "hombroIzq": [
+          -0.4,
+          0,
+          -0.1
+        ],
+        "hombroDer": [
+          -0.9,
+          0,
+          0.25
+        ],
+        "codoIzq": [
+          -1.6,
+          0,
+          0
+        ],
+        "codoDer": [
+          -2.2,
+          0,
+          0
+        ],
+        "manoDer": [
+          0.3,
+          0,
+          0
+        ],
+        "cabeza": [
+          0.15,
+          0,
+          0.12
+        ]
+      }
+    },
+    "Manos en cadera": {
+      "rot": {
+        "hombroIzq": [
+          0.2,
+          0,
+          -0.6
+        ],
+        "hombroDer": [
+          0.2,
+          0,
+          0.6
+        ],
+        "codoIzq": [
+          -1.7,
+          0,
+          0
+        ],
+        "codoDer": [
+          -1.7,
+          0,
+          0
+        ],
+        "manoIzq": [
+          0,
+          0,
+          0.4
+        ],
+        "manoDer": [
+          0,
+          0,
+          -0.4
+        ]
+      }
+    },
+    "Agachado": {
+      "rot": {
+        "hombroIzq": [
+          -0.6,
+          0,
+          -0.1
+        ],
+        "hombroDer": [
+          -0.6,
+          0,
+          0.1
+        ],
+        "codoIzq": [
+          -0.12,
+          0,
+          0
+        ],
+        "codoDer": [
+          -0.12,
+          0,
+          0
+        ],
+        "musloIzq": [
+          -0.9,
+          0,
+          -0.05
+        ],
+        "musloDer": [
+          -0.9,
+          0,
+          0.05
+        ],
+        "rodillaIzq": [
+          1.6,
+          0,
+          0
+        ],
+        "rodillaDer": [
+          1.6,
+          0,
+          0
+        ],
+        "pieIzq": [
+          -0.7,
+          0,
+          0
+        ],
+        "pieDer": [
+          -0.7,
+          0,
+          0
+        ],
+        "pecho": [
+          0.35,
+          0,
+          0
+        ],
+        "cabeza": [
+          -0.3,
+          0,
+          0
+        ]
+      },
+      "offset": [
+        0,
+        -0.25,
+        -0.05
+      ]
+    },
+    "Sentado": {
+      "rot": {
+        "musloIzq": [
+          -1.57,
+          0,
+          -0.05
+        ],
+        "musloDer": [
+          -1.57,
+          0,
+          0.05
+        ],
+        "rodillaIzq": [
+          1.57,
+          0,
+          0
+        ],
+        "rodillaDer": [
+          1.57,
+          0,
+          0
+        ],
+        "hombroIzq": [
+          -0.5,
+          0,
+          -0.05
+        ],
+        "hombroDer": [
+          -0.5,
+          0,
+          0.05
+        ],
+        "codoIzq": [
+          -0.7,
+          0,
+          0
+        ],
+        "codoDer": [
+          -0.7,
+          0,
+          0
+        ]
+      },
+      "offset": [
+        0,
+        -0.45,
+        0
+      ]
+    },
+    "Linterna suelo": {
+      "rot": {
+        "columna": [
+          0.06,
+          0,
+          0
+        ],
+        "pecho": [
+          0.14,
+          0,
+          0
+        ],
+        "cuello": [
+          0.18,
+          0,
+          0
+        ],
+        "cabeza": [
+          0.22,
+          0.1,
+          0
+        ],
+        "hombroDer": [
+          -0.85,
+          0,
+          0.12
+        ],
+        "codoDer": [
+          -0.35,
+          0,
+          0
+        ],
+        "manoDer": [
+          0.25,
+          0,
+          0
+        ],
+        "hombroIzq": [
+          0.05,
+          0,
+          -0.12
+        ],
+        "codoIzq": [
+          -0.25,
+          0,
+          0
+        ]
+      }
+    },
+    "Linterna arriba": {
+      "rot": {
+        "pecho": [
+          -0.08,
+          0,
+          0
+        ],
+        "cabeza": [
+          -0.2,
+          0,
+          0
+        ],
+        "hombroDer": [
+          -2,
+          0,
+          0.15
+        ],
+        "codoDer": [
+          -0.25,
+          0,
+          0
+        ],
+        "manoDer": [
+          -0.1,
+          0,
+          0
+        ],
+        "hombroIzq": [
+          -0.3,
+          0,
+          -0.35
+        ],
+        "codoIzq": [
+          -0.6,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "expressions": {
+    "Neutral": {
+      "cejas": 0,
+      "cejasAngulo": 0,
+      "ojoIzq": 1,
+      "ojoDer": 1,
+      "mirarX": 0,
+      "mirarY": 0,
+      "sonrisa": 0.15,
+      "boca": 0,
+      "rubor": 0
+    },
+    "Feliz": {
+      "cejas": 0.3,
+      "cejasAngulo": 0,
+      "ojoIzq": 1,
+      "ojoDer": 1,
+      "mirarX": 0,
+      "mirarY": 0,
+      "sonrisa": 0.8,
+      "boca": 0,
+      "rubor": 0.3
+    },
+    "Carcajada": {
+      "cejas": 0.5,
+      "cejasAngulo": 0,
+      "ojoIzq": 0.45,
+      "ojoDer": 0.45,
+      "mirarX": 0,
+      "mirarY": 0,
+      "sonrisa": 1,
+      "boca": 0.7,
+      "rubor": 0.6
+    },
+    "Sorpresa": {
+      "cejas": 1,
+      "cejasAngulo": 0,
+      "ojoIzq": 1,
+      "ojoDer": 1,
+      "mirarX": 0,
+      "mirarY": 0,
+      "sonrisa": 0,
+      "boca": 0.85,
+      "rubor": 0
+    },
+    "Triste": {
+      "cejas": 0.2,
+      "cejasAngulo": -0.8,
+      "ojoIzq": 0.75,
+      "ojoDer": 0.75,
+      "mirarX": 0,
+      "mirarY": -0.5,
+      "sonrisa": -0.7,
+      "boca": 0,
+      "rubor": 0
+    },
+    "Enojado": {
+      "cejas": -0.5,
+      "cejasAngulo": 1,
+      "ojoIzq": 0.8,
+      "ojoDer": 0.8,
+      "mirarX": 0,
+      "mirarY": 0,
+      "sonrisa": -0.5,
+      "boca": 0,
+      "rubor": 0
+    },
+    "Guiño": {
+      "cejas": 0.3,
+      "cejasAngulo": 0,
+      "ojoIzq": 1,
+      "ojoDer": 0.08,
+      "mirarX": 0,
+      "mirarY": 0,
+      "sonrisa": 0.7,
+      "boca": 0,
+      "rubor": 0
+    },
+    "Pensativo": {
+      "cejas": 0.35,
+      "cejasAngulo": -0.25,
+      "ojoIzq": 1,
+      "ojoDer": 1,
+      "mirarX": 0.6,
+      "mirarY": 0.6,
+      "sonrisa": 0,
+      "boca": 0,
+      "rubor": 0
+    },
+    "Dormido": {
+      "cejas": 0,
+      "cejasAngulo": 0,
+      "ojoIzq": 0.05,
+      "ojoDer": 0.05,
+      "mirarX": 0,
+      "mirarY": 0,
+      "sonrisa": 0.1,
+      "boca": 0.15,
+      "rubor": 0
+    },
+    "Mi expresión": {
+      "cejas": 0.5,
+      "cejasAngulo": 0,
+      "ojoIzq": 0.76,
+      "ojoDer": 0.77,
+      "mirarX": 0,
+      "mirarY": 0,
+      "sonrisa": 1,
+      "boca": 0.74,
+      "rubor": 0
+    }
+  },
+  "animations": [
+    {
+      "id": "anim_idle",
+      "name": "Idle",
+      "description": "Respiración suave de pie",
+      "durationSec": 2.4,
+      "loop": true,
+      "speed": 0,
+      "keyframes": [
+        {
+          "t": 0,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                0,
+                0,
+                -0.12
+              ],
+              "hombroDer": [
+                0,
+                0,
+                0.12
+              ],
+              "codoIzq": [
+                -0.12,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.12,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "t": 1.2,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                0,
+                0,
+                -0.16
+              ],
+              "hombroDer": [
+                0,
+                0,
+                0.16
+              ],
+              "codoIzq": [
+                -0.12,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.12,
+                0,
+                0
+              ],
+              "pecho": [
+                -0.04,
+                0,
+                0
+              ],
+              "cabeza": [
+                0.03,
+                0.04,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              0.008,
+              0
+            ]
+          }
+        },
+        {
+          "t": 2.4,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                0,
+                0,
+                -0.12
+              ],
+              "hombroDer": [
+                0,
+                0,
+                0.12
+              ],
+              "codoIzq": [
+                -0.12,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.12,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      ],
+      "preset": true
+    },
+    {
+      "id": "anim_caminar",
+      "name": "Caminar",
+      "description": "Ciclo de caminata natural (1.3 m/s)",
+      "durationSec": 1,
+      "loop": true,
+      "speed": 1.3,
+      "keyframes": [
+        {
+          "t": 0,
+          "pose": {
+            "rot": {
+              "musloIzq": [
+                -0.42,
+                0,
+                0
+              ],
+              "rodillaIzq": [
+                0.08,
+                0,
+                0
+              ],
+              "pieIzq": [
+                -0.2,
+                0,
+                0
+              ],
+              "musloDer": [
+                0.35,
+                0,
+                0
+              ],
+              "rodillaDer": [
+                0.3,
+                0,
+                0
+              ],
+              "pieDer": [
+                0.25,
+                0,
+                0
+              ],
+              "hombroIzq": [
+                0.35,
+                0,
+                -0.1
+              ],
+              "hombroDer": [
+                -0.35,
+                0,
+                0.1
+              ],
+              "codoIzq": [
+                -0.2,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.45,
+                0,
+                0
+              ],
+              "cadera": [
+                0,
+                0.12,
+                0
+              ],
+              "pecho": [
+                0.04,
+                -0.12,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              -0.025,
+              0
+            ]
+          }
+        },
+        {
+          "t": 0.25,
+          "pose": {
+            "rot": {
+              "musloIzq": [
+                -0.05,
+                0,
+                0
+              ],
+              "rodillaIzq": [
+                0.05,
+                0,
+                0
+              ],
+              "pieIzq": [
+                0,
+                0,
+                0
+              ],
+              "musloDer": [
+                -0.25,
+                0,
+                0
+              ],
+              "rodillaDer": [
+                0.85,
+                0,
+                0
+              ],
+              "pieDer": [
+                0.2,
+                0,
+                0
+              ],
+              "hombroIzq": [
+                0,
+                0,
+                -0.1
+              ],
+              "hombroDer": [
+                0,
+                0,
+                0.1
+              ],
+              "codoIzq": [
+                -0.25,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.25,
+                0,
+                0
+              ],
+              "pecho": [
+                0.04,
+                0,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              0.02,
+              0
+            ]
+          }
+        },
+        {
+          "t": 0.5,
+          "pose": {
+            "rot": {
+              "musloDer": [
+                -0.42,
+                0,
+                0
+              ],
+              "rodillaDer": [
+                0.08,
+                0,
+                0
+              ],
+              "pieDer": [
+                -0.2,
+                0,
+                0
+              ],
+              "musloIzq": [
+                0.35,
+                0,
+                0
+              ],
+              "rodillaIzq": [
+                0.3,
+                0,
+                0
+              ],
+              "pieIzq": [
+                0.25,
+                0,
+                0
+              ],
+              "hombroDer": [
+                0.35,
+                0,
+                0.1
+              ],
+              "hombroIzq": [
+                -0.35,
+                0,
+                -0.1
+              ],
+              "codoDer": [
+                -0.2,
+                0,
+                0
+              ],
+              "codoIzq": [
+                -0.45,
+                0,
+                0
+              ],
+              "cadera": [
+                0,
+                -0.12,
+                0
+              ],
+              "pecho": [
+                0.04,
+                0.12,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              -0.025,
+              0
+            ]
+          }
+        },
+        {
+          "t": 0.75,
+          "pose": {
+            "rot": {
+              "musloDer": [
+                -0.05,
+                0,
+                0
+              ],
+              "rodillaDer": [
+                0.05,
+                0,
+                0
+              ],
+              "pieDer": [
+                0,
+                0,
+                0
+              ],
+              "musloIzq": [
+                -0.25,
+                0,
+                0
+              ],
+              "rodillaIzq": [
+                0.85,
+                0,
+                0
+              ],
+              "pieIzq": [
+                0.2,
+                0,
+                0
+              ],
+              "hombroDer": [
+                0,
+                0,
+                0.1
+              ],
+              "hombroIzq": [
+                0,
+                0,
+                -0.1
+              ],
+              "codoDer": [
+                -0.25,
+                0,
+                0
+              ],
+              "codoIzq": [
+                -0.25,
+                0,
+                0
+              ],
+              "pecho": [
+                0.04,
+                0,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              0.02,
+              0
+            ]
+          }
+        },
+        {
+          "t": 1,
+          "pose": {
+            "rot": {
+              "musloIzq": [
+                -0.42,
+                0,
+                0
+              ],
+              "rodillaIzq": [
+                0.08,
+                0,
+                0
+              ],
+              "pieIzq": [
+                -0.2,
+                0,
+                0
+              ],
+              "musloDer": [
+                0.35,
+                0,
+                0
+              ],
+              "rodillaDer": [
+                0.3,
+                0,
+                0
+              ],
+              "pieDer": [
+                0.25,
+                0,
+                0
+              ],
+              "hombroIzq": [
+                0.35,
+                0,
+                -0.1
+              ],
+              "hombroDer": [
+                -0.35,
+                0,
+                0.1
+              ],
+              "codoIzq": [
+                -0.2,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.45,
+                0,
+                0
+              ],
+              "cadera": [
+                0,
+                0.12,
+                0
+              ],
+              "pecho": [
+                0.04,
+                -0.12,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              -0.025,
+              0
+            ]
+          }
+        }
+      ],
+      "preset": true
+    },
+    {
+      "id": "anim_correr",
+      "name": "Correr",
+      "description": "Ciclo de carrera con fase aérea (3.4 m/s)",
+      "durationSec": 0.64,
+      "loop": true,
+      "speed": 3.4,
+      "keyframes": [
+        {
+          "t": 0,
+          "pose": {
+            "rot": {
+              "musloIzq": [
+                -0.85,
+                0,
+                0
+              ],
+              "rodillaIzq": [
+                0.35,
+                0,
+                0
+              ],
+              "pieIzq": [
+                -0.25,
+                0,
+                0
+              ],
+              "musloDer": [
+                0.45,
+                0,
+                0
+              ],
+              "rodillaDer": [
+                1,
+                0,
+                0
+              ],
+              "pieDer": [
+                0.45,
+                0,
+                0
+              ],
+              "hombroIzq": [
+                0.7,
+                0,
+                -0.15
+              ],
+              "hombroDer": [
+                -0.8,
+                0,
+                0.15
+              ],
+              "codoIzq": [
+                -1.3,
+                0,
+                0
+              ],
+              "codoDer": [
+                -1.5,
+                0,
+                0
+              ],
+              "columna": [
+                0.12,
+                0,
+                0
+              ],
+              "pecho": [
+                0.1,
+                -0.15,
+                0
+              ],
+              "cabeza": [
+                -0.15,
+                0.1,
+                0
+              ],
+              "cadera": [
+                0,
+                0.15,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              -0.04,
+              0
+            ]
+          }
+        },
+        {
+          "t": 0.16,
+          "pose": {
+            "rot": {
+              "musloIzq": [
+                -0.2,
+                0,
+                0
+              ],
+              "rodillaIzq": [
+                0.4,
+                0,
+                0
+              ],
+              "pieIzq": [
+                0.2,
+                0,
+                0
+              ],
+              "musloDer": [
+                -0.55,
+                0,
+                0
+              ],
+              "rodillaDer": [
+                1.8,
+                0,
+                0
+              ],
+              "pieDer": [
+                0.4,
+                0,
+                0
+              ],
+              "hombroIzq": [
+                0.1,
+                0,
+                -0.15
+              ],
+              "hombroDer": [
+                -0.1,
+                0,
+                0.15
+              ],
+              "codoIzq": [
+                -1.4,
+                0,
+                0
+              ],
+              "codoDer": [
+                -1.4,
+                0,
+                0
+              ],
+              "columna": [
+                0.12,
+                0,
+                0
+              ],
+              "pecho": [
+                0.1,
+                0,
+                0
+              ],
+              "cabeza": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              0.07,
+              0
+            ]
+          }
+        },
+        {
+          "t": 0.32,
+          "pose": {
+            "rot": {
+              "musloDer": [
+                -0.85,
+                0,
+                0
+              ],
+              "rodillaDer": [
+                0.35,
+                0,
+                0
+              ],
+              "pieDer": [
+                -0.25,
+                0,
+                0
+              ],
+              "musloIzq": [
+                0.45,
+                0,
+                0
+              ],
+              "rodillaIzq": [
+                1,
+                0,
+                0
+              ],
+              "pieIzq": [
+                0.45,
+                0,
+                0
+              ],
+              "hombroDer": [
+                0.7,
+                0,
+                0.15
+              ],
+              "hombroIzq": [
+                -0.8,
+                0,
+                -0.15
+              ],
+              "codoDer": [
+                -1.3,
+                0,
+                0
+              ],
+              "codoIzq": [
+                -1.5,
+                0,
+                0
+              ],
+              "columna": [
+                0.12,
+                0,
+                0
+              ],
+              "pecho": [
+                0.1,
+                0.15,
+                0
+              ],
+              "cabeza": [
+                -0.15,
+                -0.1,
+                0
+              ],
+              "cadera": [
+                0,
+                -0.15,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              -0.04,
+              0
+            ]
+          }
+        },
+        {
+          "t": 0.48,
+          "pose": {
+            "rot": {
+              "musloDer": [
+                -0.2,
+                0,
+                0
+              ],
+              "rodillaDer": [
+                0.4,
+                0,
+                0
+              ],
+              "pieDer": [
+                0.2,
+                0,
+                0
+              ],
+              "musloIzq": [
+                -0.55,
+                0,
+                0
+              ],
+              "rodillaIzq": [
+                1.8,
+                0,
+                0
+              ],
+              "pieIzq": [
+                0.4,
+                0,
+                0
+              ],
+              "hombroDer": [
+                0.1,
+                0,
+                0.15
+              ],
+              "hombroIzq": [
+                -0.1,
+                0,
+                -0.15
+              ],
+              "codoDer": [
+                -1.4,
+                0,
+                0
+              ],
+              "codoIzq": [
+                -1.4,
+                0,
+                0
+              ],
+              "columna": [
+                0.12,
+                0,
+                0
+              ],
+              "pecho": [
+                0.1,
+                0,
+                0
+              ],
+              "cabeza": [
+                -0.15,
+                0,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              0.07,
+              0
+            ]
+          }
+        },
+        {
+          "t": 0.64,
+          "pose": {
+            "rot": {
+              "musloIzq": [
+                -0.85,
+                0,
+                0
+              ],
+              "rodillaIzq": [
+                0.35,
+                0,
+                0
+              ],
+              "pieIzq": [
+                -0.25,
+                0,
+                0
+              ],
+              "musloDer": [
+                0.45,
+                0,
+                0
+              ],
+              "rodillaDer": [
+                1,
+                0,
+                0
+              ],
+              "pieDer": [
+                0.45,
+                0,
+                0
+              ],
+              "hombroIzq": [
+                0.7,
+                0,
+                -0.15
+              ],
+              "hombroDer": [
+                -0.8,
+                0,
+                0.15
+              ],
+              "codoIzq": [
+                -1.3,
+                0,
+                0
+              ],
+              "codoDer": [
+                -1.5,
+                0,
+                0
+              ],
+              "columna": [
+                0.12,
+                0,
+                0
+              ],
+              "pecho": [
+                0.1,
+                -0.15,
+                0
+              ],
+              "cabeza": [
+                -0.15,
+                0.1,
+                0
+              ],
+              "cadera": [
+                0,
+                0.15,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              -0.04,
+              0
+            ]
+          }
+        }
+      ],
+      "preset": true
+    },
+    {
+      "id": "anim_saltar",
+      "name": "Saltar",
+      "description": "Salto vertical: impulso, vuelo y aterrizaje",
+      "durationSec": 1.3,
+      "loop": false,
+      "speed": 0,
+      "keyframes": [
+        {
+          "t": 0,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                0,
+                0,
+                -0.12
+              ],
+              "hombroDer": [
+                0,
+                0,
+                0.12
+              ],
+              "codoIzq": [
+                -0.12,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.12,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "t": 0.32,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                0.7,
+                0,
+                -0.2
+              ],
+              "hombroDer": [
+                0.7,
+                0,
+                0.2
+              ],
+              "codoIzq": [
+                -0.12,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.12,
+                0,
+                0
+              ],
+              "musloIzq": [
+                -0.9,
+                0,
+                -0.05
+              ],
+              "musloDer": [
+                -0.9,
+                0,
+                0.05
+              ],
+              "rodillaIzq": [
+                1.6,
+                0,
+                0
+              ],
+              "rodillaDer": [
+                1.6,
+                0,
+                0
+              ],
+              "pieIzq": [
+                -0.7,
+                0,
+                0
+              ],
+              "pieDer": [
+                -0.7,
+                0,
+                0
+              ],
+              "pecho": [
+                0.35,
+                0,
+                0
+              ],
+              "cabeza": [
+                -0.3,
+                0,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              -0.25,
+              -0.05
+            ]
+          },
+          "expression": "Enojado"
+        },
+        {
+          "t": 0.5,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                -0.3,
+                0,
+                -2.7
+              ],
+              "hombroDer": [
+                -0.3,
+                0,
+                2.7
+              ],
+              "codoIzq": [
+                -0.2,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.2,
+                0,
+                0
+              ],
+              "pieIzq": [
+                0.6,
+                0,
+                0
+              ],
+              "pieDer": [
+                0.6,
+                0,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              0.12,
+              0
+            ]
+          },
+          "expression": "Feliz"
+        },
+        {
+          "t": 0.72,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                -0.3,
+                0,
+                -2.7
+              ],
+              "hombroDer": [
+                -0.3,
+                0,
+                2.7
+              ],
+              "codoIzq": [
+                -0.2,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.2,
+                0,
+                0
+              ],
+              "musloIzq": [
+                -0.6,
+                0,
+                0
+              ],
+              "musloDer": [
+                -0.6,
+                0,
+                0
+              ],
+              "rodillaIzq": [
+                1,
+                0,
+                0
+              ],
+              "rodillaDer": [
+                1,
+                0,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              0.55,
+              0
+            ]
+          },
+          "expression": "Carcajada"
+        },
+        {
+          "t": 0.98,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                -0.5,
+                0,
+                -0.6
+              ],
+              "hombroDer": [
+                -0.5,
+                0,
+                0.6
+              ],
+              "codoIzq": [
+                -0.12,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.12,
+                0,
+                0
+              ],
+              "musloIzq": [
+                -0.9,
+                0,
+                -0.05
+              ],
+              "musloDer": [
+                -0.9,
+                0,
+                0.05
+              ],
+              "rodillaIzq": [
+                1.6,
+                0,
+                0
+              ],
+              "rodillaDer": [
+                1.6,
+                0,
+                0
+              ],
+              "pieIzq": [
+                -0.7,
+                0,
+                0
+              ],
+              "pieDer": [
+                -0.7,
+                0,
+                0
+              ],
+              "pecho": [
+                0.35,
+                0,
+                0
+              ],
+              "cabeza": [
+                -0.3,
+                0,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              -0.18,
+              -0.03
+            ]
+          },
+          "expression": "Feliz"
+        },
+        {
+          "t": 1.3,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                0,
+                0,
+                -0.12
+              ],
+              "hombroDer": [
+                0,
+                0,
+                0.12
+              ],
+              "codoIzq": [
+                -0.12,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.12,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      ],
+      "preset": true
+    },
+    {
+      "id": "anim_saludar",
+      "name": "Saludar",
+      "description": "Saluda con la mano derecha",
+      "durationSec": 1.6,
+      "loop": true,
+      "speed": 0,
+      "keyframes": [
+        {
+          "t": 0,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                0,
+                0,
+                -0.12
+              ],
+              "hombroDer": [
+                0,
+                0,
+                2.5
+              ],
+              "codoIzq": [
+                -0.12,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.4,
+                0,
+                0.35
+              ],
+              "cabeza": [
+                0,
+                0,
+                -0.08
+              ]
+            }
+          },
+          "expression": "Feliz"
+        },
+        {
+          "t": 0.4,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                0,
+                0,
+                -0.12
+              ],
+              "hombroDer": [
+                0,
+                0,
+                2.5
+              ],
+              "codoIzq": [
+                -0.12,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.4,
+                0,
+                -0.35
+              ],
+              "cabeza": [
+                0,
+                0,
+                -0.12
+              ]
+            }
+          },
+          "expression": "Feliz"
+        },
+        {
+          "t": 0.8,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                0,
+                0,
+                -0.12
+              ],
+              "hombroDer": [
+                0,
+                0,
+                2.5
+              ],
+              "codoIzq": [
+                -0.12,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.4,
+                0,
+                0.35
+              ],
+              "cabeza": [
+                0,
+                0,
+                -0.08
+              ]
+            }
+          },
+          "expression": "Feliz"
+        },
+        {
+          "t": 1.2,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                0,
+                0,
+                -0.12
+              ],
+              "hombroDer": [
+                0,
+                0,
+                2.5
+              ],
+              "codoIzq": [
+                -0.12,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.4,
+                0,
+                -0.35
+              ],
+              "cabeza": [
+                0,
+                0,
+                -0.12
+              ]
+            }
+          },
+          "expression": "Feliz"
+        },
+        {
+          "t": 1.6,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                0,
+                0,
+                -0.12
+              ],
+              "hombroDer": [
+                0,
+                0,
+                2.5
+              ],
+              "codoIzq": [
+                -0.12,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.4,
+                0,
+                0.35
+              ],
+              "cabeza": [
+                0,
+                0,
+                -0.08
+              ]
+            }
+          },
+          "expression": "Feliz"
+        }
+      ],
+      "preset": true
+    },
+    {
+      "id": "anim_bailar",
+      "name": "Bailar",
+      "description": "Baile alegre con balanceo de cadera",
+      "durationSec": 1,
+      "loop": true,
+      "speed": 0,
+      "keyframes": [
+        {
+          "t": 0,
+          "pose": {
+            "rot": {
+              "cadera": [
+                0,
+                0.3,
+                0.08
+              ],
+              "pecho": [
+                0,
+                -0.3,
+                -0.08
+              ],
+              "hombroIzq": [
+                -0.4,
+                0,
+                -2.4
+              ],
+              "hombroDer": [
+                0,
+                0,
+                0.5
+              ],
+              "codoDer": [
+                -1.4,
+                0,
+                0
+              ],
+              "rodillaIzq": [
+                0.3,
+                0,
+                0
+              ],
+              "musloIzq": [
+                -0.2,
+                0,
+                0
+              ],
+              "cabeza": [
+                0,
+                0.2,
+                0.1
+              ]
+            },
+            "offset": [
+              0,
+              -0.04,
+              0
+            ]
+          },
+          "expression": "Carcajada"
+        },
+        {
+          "t": 0.25,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                0,
+                0,
+                -1.2
+              ],
+              "hombroDer": [
+                0,
+                0,
+                1.2
+              ],
+              "codoIzq": [
+                -0.8,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.8,
+                0,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              0.03,
+              0
+            ]
+          },
+          "expression": "Feliz"
+        },
+        {
+          "t": 0.5,
+          "pose": {
+            "rot": {
+              "cadera": [
+                0,
+                -0.3,
+                -0.08
+              ],
+              "pecho": [
+                0,
+                0.3,
+                0.08
+              ],
+              "hombroDer": [
+                -0.4,
+                0,
+                2.4
+              ],
+              "hombroIzq": [
+                0,
+                0,
+                -0.5
+              ],
+              "codoIzq": [
+                -1.4,
+                0,
+                0
+              ],
+              "rodillaDer": [
+                0.3,
+                0,
+                0
+              ],
+              "musloDer": [
+                -0.2,
+                0,
+                0
+              ],
+              "cabeza": [
+                0,
+                -0.2,
+                -0.1
+              ]
+            },
+            "offset": [
+              0,
+              -0.04,
+              0
+            ]
+          },
+          "expression": "Carcajada"
+        },
+        {
+          "t": 0.75,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                0,
+                0,
+                -1.2
+              ],
+              "hombroDer": [
+                0,
+                0,
+                1.2
+              ],
+              "codoIzq": [
+                -0.8,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.8,
+                0,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              0.03,
+              0
+            ]
+          },
+          "expression": "Feliz"
+        },
+        {
+          "t": 1,
+          "pose": {
+            "rot": {
+              "cadera": [
+                0,
+                0.3,
+                0.08
+              ],
+              "pecho": [
+                0,
+                -0.3,
+                -0.08
+              ],
+              "hombroIzq": [
+                -0.4,
+                0,
+                -2.4
+              ],
+              "hombroDer": [
+                0,
+                0,
+                0.5
+              ],
+              "codoDer": [
+                -1.4,
+                0,
+                0
+              ],
+              "rodillaIzq": [
+                0.3,
+                0,
+                0
+              ],
+              "musloIzq": [
+                -0.2,
+                0,
+                0
+              ],
+              "cabeza": [
+                0,
+                0.2,
+                0.1
+              ]
+            },
+            "offset": [
+              0,
+              -0.04,
+              0
+            ]
+          },
+          "expression": "Carcajada"
+        }
+      ],
+      "preset": true
+    },
+    {
+      "id": "anim_celebrar",
+      "name": "Celebrar",
+      "description": "Brazos arriba con saltitos de alegría",
+      "durationSec": 0.8,
+      "loop": true,
+      "speed": 0,
+      "keyframes": [
+        {
+          "t": 0,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                -0.3,
+                0,
+                -2.7
+              ],
+              "hombroDer": [
+                -0.3,
+                0,
+                2.7
+              ],
+              "codoIzq": [
+                -0.2,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.2,
+                0,
+                0
+              ],
+              "cabeza": [
+                -0.2,
+                0,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              0,
+              0
+            ]
+          },
+          "expression": "Carcajada"
+        },
+        {
+          "t": 0.2,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                -0.3,
+                0,
+                -2.4
+              ],
+              "hombroDer": [
+                -0.3,
+                0,
+                2.4
+              ],
+              "codoIzq": [
+                -0.2,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.2,
+                0,
+                0
+              ],
+              "rodillaIzq": [
+                0.5,
+                0,
+                0
+              ],
+              "rodillaDer": [
+                0.5,
+                0,
+                0
+              ],
+              "musloIzq": [
+                -0.3,
+                0,
+                0
+              ],
+              "musloDer": [
+                -0.3,
+                0,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              0.14,
+              0
+            ]
+          },
+          "expression": "Carcajada"
+        },
+        {
+          "t": 0.4,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                -0.3,
+                0,
+                -2.7
+              ],
+              "hombroDer": [
+                -0.3,
+                0,
+                2.7
+              ],
+              "codoIzq": [
+                -0.2,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.2,
+                0,
+                0
+              ],
+              "cabeza": [
+                -0.2,
+                0,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              0,
+              0
+            ]
+          },
+          "expression": "Carcajada"
+        },
+        {
+          "t": 0.6,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                -0.3,
+                0,
+                -2.7
+              ],
+              "hombroDer": [
+                -0.3,
+                0,
+                2.7
+              ],
+              "codoIzq": [
+                -0.2,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.2,
+                0,
+                0
+              ],
+              "musloIzq": [
+                -0.2,
+                0,
+                0
+              ],
+              "musloDer": [
+                -0.2,
+                0,
+                0
+              ],
+              "rodillaIzq": [
+                0.4,
+                0,
+                0
+              ],
+              "rodillaDer": [
+                0.4,
+                0,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              -0.05,
+              0
+            ]
+          },
+          "expression": "Feliz"
+        },
+        {
+          "t": 0.8,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                -0.3,
+                0,
+                -2.7
+              ],
+              "hombroDer": [
+                -0.3,
+                0,
+                2.7
+              ],
+              "codoIzq": [
+                -0.2,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.2,
+                0,
+                0
+              ],
+              "cabeza": [
+                -0.2,
+                0,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              0,
+              0
+            ]
+          },
+          "expression": "Carcajada"
+        }
+      ],
+      "preset": true
+    },
+    {
+      "id": "anim_sentarse",
+      "name": "Sentarse",
+      "description": "Se sienta (necesita un asiento ~0.5 m)",
+      "durationSec": 1,
+      "loop": false,
+      "speed": 0,
+      "keyframes": [
+        {
+          "t": 0,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                0,
+                0,
+                -0.12
+              ],
+              "hombroDer": [
+                0,
+                0,
+                0.12
+              ],
+              "codoIzq": [
+                -0.12,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.12,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "t": 0.5,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                -0.9,
+                0,
+                -0.1
+              ],
+              "hombroDer": [
+                -0.9,
+                0,
+                0.1
+              ],
+              "codoIzq": [
+                -0.12,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.12,
+                0,
+                0
+              ],
+              "musloIzq": [
+                -0.9,
+                0,
+                -0.05
+              ],
+              "musloDer": [
+                -0.9,
+                0,
+                0.05
+              ],
+              "rodillaIzq": [
+                1.6,
+                0,
+                0
+              ],
+              "rodillaDer": [
+                1.6,
+                0,
+                0
+              ],
+              "pieIzq": [
+                -0.7,
+                0,
+                0
+              ],
+              "pieDer": [
+                -0.7,
+                0,
+                0
+              ],
+              "pecho": [
+                0.35,
+                0,
+                0
+              ],
+              "cabeza": [
+                -0.3,
+                0,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              -0.3,
+              -0.12
+            ]
+          }
+        },
+        {
+          "t": 1,
+          "pose": {
+            "rot": {
+              "musloIzq": [
+                -1.57,
+                0,
+                -0.05
+              ],
+              "musloDer": [
+                -1.57,
+                0,
+                0.05
+              ],
+              "rodillaIzq": [
+                1.57,
+                0,
+                0
+              ],
+              "rodillaDer": [
+                1.57,
+                0,
+                0
+              ],
+              "hombroIzq": [
+                -0.5,
+                0,
+                -0.05
+              ],
+              "hombroDer": [
+                -0.5,
+                0,
+                0.05
+              ],
+              "codoIzq": [
+                -0.7,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.7,
+                0,
+                0
+              ]
+            },
+            "offset": [
+              0,
+              -0.45,
+              0
+            ]
+          }
+        }
+      ],
+      "preset": true
+    },
+    {
+      "id": "anim_mirar_alrededor",
+      "name": "Mirar alrededor",
+      "description": "Gira la cabeza buscando algo",
+      "durationSec": 2.4,
+      "loop": true,
+      "speed": 0,
+      "keyframes": [
+        {
+          "t": 0,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                0,
+                0,
+                -0.12
+              ],
+              "hombroDer": [
+                0,
+                0,
+                0.12
+              ],
+              "codoIzq": [
+                -0.12,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.12,
+                0,
+                0
+              ],
+              "cuello": [
+                0,
+                0.5,
+                0
+              ],
+              "cabeza": [
+                0,
+                0.3,
+                0
+              ],
+              "pecho": [
+                0,
+                0.15,
+                0
+              ]
+            }
+          },
+          "expression": "Pensativo"
+        },
+        {
+          "t": 1.2,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                0,
+                0,
+                -0.12
+              ],
+              "hombroDer": [
+                0,
+                0,
+                0.12
+              ],
+              "codoIzq": [
+                -0.12,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.12,
+                0,
+                0
+              ],
+              "cuello": [
+                0,
+                -0.5,
+                0
+              ],
+              "cabeza": [
+                0,
+                -0.3,
+                0
+              ],
+              "pecho": [
+                0,
+                -0.15,
+                0
+              ]
+            }
+          },
+          "expression": "Pensativo"
+        },
+        {
+          "t": 2.4,
+          "pose": {
+            "rot": {
+              "hombroIzq": [
+                0,
+                0,
+                -0.12
+              ],
+              "hombroDer": [
+                0,
+                0,
+                0.12
+              ],
+              "codoIzq": [
+                -0.12,
+                0,
+                0
+              ],
+              "codoDer": [
+                -0.12,
+                0,
+                0
+              ],
+              "cuello": [
+                0,
+                0.5,
+                0
+              ],
+              "cabeza": [
+                0,
+                0.3,
+                0
+              ],
+              "pecho": [
+                0,
+                0.15,
+                0
+              ]
+            }
+          },
+          "expression": "Pensativo"
+        }
+      ],
+      "preset": true
+    },
+    {
+      "id": "anim_do5elp",
+      "name": "Alumbrar suelo",
+      "description": "Respiración suave de pie",
+      "durationSec": 3,
+      "loop": true,
+      "speed": 0,
+      "keyframes": [
+        {
+          "t": 0,
+          "pose": {
+            "rot": {
+              "columna": [
+                0.06,
+                0.06,
+                0
+              ],
+              "pecho": [
+                0.14,
+                0,
+                0
+              ],
+              "cuello": [
+                0.18,
+                0,
+                0
+              ],
+              "cabeza": [
+                0.22,
+                0.12,
+                0.03
+              ],
+              "hombroDer": [
+                -0.85,
+                0,
+                0.16
+              ],
+              "codoDer": [
+                -0.35,
+                0,
+                0
+              ],
+              "manoDer": [
+                0.25,
+                0,
+                0
+              ],
+              "hombroIzq": [
+                0.05,
+                0,
+                -0.12
+              ],
+              "codoIzq": [
+                -0.25,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "t": 1.5,
+          "pose": {
+            "rot": {
+              "columna": [
+                0.07,
+                -0.06,
+                0
+              ],
+              "pecho": [
+                0.17,
+                0,
+                0
+              ],
+              "cuello": [
+                0.18,
+                0,
+                0
+              ],
+              "cabeza": [
+                0.24,
+                -0.12,
+                -0.03
+              ],
+              "hombroDer": [
+                -0.88,
+                0,
+                0.04
+              ],
+              "codoDer": [
+                -0.38,
+                0,
+                0
+              ],
+              "manoDer": [
+                0.25,
+                0,
+                0
+              ],
+              "hombroIzq": [
+                0.07,
+                0,
+                -0.12
+              ],
+              "codoIzq": [
+                -0.28,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "t": 3,
+          "pose": {
+            "rot": {
+              "columna": [
+                0.06,
+                0.06,
+                0
+              ],
+              "pecho": [
+                0.14,
+                0,
+                0
+              ],
+              "cuello": [
+                0.18,
+                0,
+                0
+              ],
+              "cabeza": [
+                0.22,
+                0.12,
+                0.03
+              ],
+              "hombroDer": [
+                -0.85,
+                0,
+                0.16
+              ],
+              "codoDer": [
+                -0.35,
+                0,
+                0
+              ],
+              "manoDer": [
+                0.25,
+                0,
+                0
+              ],
+              "hombroIzq": [
+                0.05,
+                0,
+                -0.12
+              ],
+              "codoIzq": [
+                -0.25,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      ],
+      "preset": false
+    }
+  ],
+  "mesh": {
+    "file": "modelos/Personaje_tripo_10ddc3.glb",
+    "height": 1.6,
+    "rotationY": 4.71238898038469,
+    "face": true,
+    "stats": {
+      "vertices": 0,
+      "faces": 80000
+    },
+    "rig": {
+      "joints": {
+        "cadera": [
+          0,
+          0.2895383219242096,
+          0.050458379089832306
+        ],
+        "columna": [
+          0,
+          0.4315380121946335,
+          0.050458379089832306
+        ],
+        "pecho": [
+          0,
+          0.5789992290139199,
+          0.050458379089832306
+        ],
+        "cuello": [
+          0,
+          0.8633108278512958,
+          0.036004263907670975
+        ],
+        "cabeza": [
+          0,
+          0.9341463274657729,
+          0.036004263907670975
+        ],
+        "hombroIzq": [
+          -0.27867220103740686,
+          0.7701526582241058,
+          0.032298402358475364
+        ],
+        "codoIzq": [
+          -0.42414437214120493,
+          0.7708528760035721,
+          0.032298402358475364
+        ],
+        "manoIzq": [
+          -0.6240849111490082,
+          0.7764823103209506,
+          0.032298402358475364
+        ],
+        "musloIzq": [
+          -0.176476389169693,
+          0.24800000369548797,
+          0.0734131783246994
+        ],
+        "pieIzq": [
+          -0.176476389169693,
+          0.04928000073432922,
+          0.0734131783246994
+        ],
+        "rodillaIzq": [
+          -0.176476389169693,
+          0.14864000221490858,
+          0.0734131783246994
+        ],
+        "hombroDer": [
+          0.27867220103740686,
+          0.7701526582241058,
+          0.032298402358475364
+        ],
+        "codoDer": [
+          0.42414437214120493,
+          0.7708528760035721,
+          0.032298402358475364
+        ],
+        "manoDer": [
+          0.6240849111490082,
+          0.7764823103209506,
+          0.032298402358475364
+        ],
+        "musloDer": [
+          0.17463693022727966,
+          0.24800000369548797,
+          0.06307245045900345
+        ],
+        "pieDer": [
+          0.17463693022727966,
+          0.04928000073432922,
+          0.06307245045900345
+        ],
+        "rodillaDer": [
+          0.17463693022727966,
+          0.14864000221490858,
+          0.06307245045900345
+        ],
+        "indiceIzq": [
+          -0.6596053849201035,
+          0.7769075391551028,
+          0.057099398049269647
+        ],
+        "dedosIzq": [
+          -0.6596053849201035,
+          0.7769075391551028,
+          -0.0030120338213398754
+        ],
+        "pulgarIzq": [
+          -0.633557037487967,
+          0.7765957046767246,
+          0.08515139958888743
+        ],
+        "indiceDer": [
+          0.6596053849201035,
+          0.7769075391551028,
+          0.057099398049269647
+        ],
+        "dedosDer": [
+          0.6596053849201035,
+          0.7769075391551028,
+          -0.0030120338213398754
+        ],
+        "pulgarDer": [
+          0.633557037487967,
+          0.7765957046767246,
+          0.08515139958888743
+        ]
+      },
+      "tips": {
+        "manoIzq": [
+          -0.7720121145248413,
+          0.7760586142539978,
+          0.032298402358475364
+        ],
+        "pieIzq": [
+          -0.176476389169693,
+          0,
+          0.22159747779369354
+        ],
+        "manoDer": [
+          0.7720121145248413,
+          0.7760586142539978,
+          0.032298402358475364
+        ],
+        "pieDer": [
+          0.17463693022727966,
+          0,
+          0.22060199081897736
+        ],
+        "cabeza": [
+          0,
+          1.600000023841858,
+          0.036004263907670975
+        ]
+      },
+      "bindShoulder": {
+        "hombroIzq": -1.5756097035834418,
+        "hombroDer": 1.5756097035834418
+      },
+      "face": {
+        "center": [
+          0,
+          1.1820705761164427,
+          0.13329644654989237
+        ],
+        "scale": 2.6856413920720423
+      },
+      "armRadius": 0.08579325675964355,
+      "torsoHalf": 0.5164251750707626,
+      "bindElbow": {
+        "codoIzq": -0.023334729160295886,
+        "codoDer": 0.023334729160295886
+      }
+    },
+    "rigEdit": {
+      "joints": {
+        "cadera": [
+          0,
+          0.2895383219242096,
+          0.050458379089832306
+        ],
+        "columna": [
+          0,
+          0.4315380121946335,
+          0.050458379089832306
+        ],
+        "pecho": [
+          0,
+          0.5789992290139199,
+          0.050458379089832306
+        ],
+        "cuello": [
+          0,
+          0.8633108278512958,
+          0.036004263907670975
+        ],
+        "cabeza": [
+          0,
+          0.9341463274657729,
+          0.036004263907670975
+        ],
+        "hombroIzq": [
+          -0.27867220103740686,
+          0.7701526582241058,
+          0.032298402358475364
+        ],
+        "codoIzq": [
+          -0.42414437214120493,
+          0.7708528760035721,
+          0.032298402358475364
+        ],
+        "manoIzq": [
+          -0.6240849111490082,
+          0.7764823103209506,
+          0.032298402358475364
+        ],
+        "musloIzq": [
+          -0.176476389169693,
+          0.24800000369548797,
+          0.0734131783246994
+        ],
+        "pieIzq": [
+          -0.176476389169693,
+          0.04928000073432922,
+          0.0734131783246994
+        ],
+        "rodillaIzq": [
+          -0.176476389169693,
+          0.14864000221490858,
+          0.0734131783246994
+        ],
+        "hombroDer": [
+          0.27867220103740686,
+          0.7701526582241058,
+          0.032298402358475364
+        ],
+        "codoDer": [
+          0.42414437214120493,
+          0.7708528760035721,
+          0.032298402358475364
+        ],
+        "manoDer": [
+          0.6240849111490082,
+          0.7764823103209506,
+          0.032298402358475364
+        ],
+        "musloDer": [
+          0.17463693022727966,
+          0.24800000369548797,
+          0.06307245045900345
+        ],
+        "pieDer": [
+          0.17463693022727966,
+          0.04928000073432922,
+          0.06307245045900345
+        ],
+        "rodillaDer": [
+          0.17463693022727966,
+          0.14864000221490858,
+          0.06307245045900345
+        ],
+        "indiceIzq": [
+          -0.6596053849201035,
+          0.7769075391551028,
+          0.057099398049269647
+        ],
+        "dedosIzq": [
+          -0.6596053849201035,
+          0.7769075391551028,
+          -0.0030120338213398754
+        ],
+        "pulgarIzq": [
+          -0.633557037487967,
+          0.7765957046767246,
+          0.08515139958888743
+        ],
+        "indiceDer": [
+          0.6596053849201035,
+          0.7769075391551028,
+          0.057099398049269647
+        ],
+        "dedosDer": [
+          0.6596053849201035,
+          0.7769075391551028,
+          -0.0030120338213398754
+        ],
+        "pulgarDer": [
+          0.633557037487967,
+          0.7765957046767246,
+          0.08515139958888743
+        ]
+      },
+      "tips": {
+        "manoIzq": [
+          -0.7720121145248413,
+          0.7760586142539978,
+          0.032298402358475364
+        ],
+        "pieIzq": [
+          -0.176476389169693,
+          0,
+          0.22159747779369354
+        ],
+        "manoDer": [
+          0.7720121145248413,
+          0.7760586142539978,
+          0.032298402358475364
+        ],
+        "pieDer": [
+          0.17463693022727966,
+          0,
+          0.22060199081897736
+        ],
+        "cabeza": [
+          0,
+          1.600000023841858,
+          0.036004263907670975
+        ]
+      },
+      "bindShoulder": {
+        "hombroIzq": -1.5756097035834418,
+        "hombroDer": 1.5756097035834418
+      },
+      "face": {
+        "center": [
+          0,
+          1.1820705761164427,
+          0.13329644654989237
+        ],
+        "scale": 2.6856413920720423
+      },
+      "armRadius": 0.08579325675964355,
+      "torsoHalf": 0.5164251750707626,
+      "bindElbow": {
+        "codoIzq": -0.011028573425774457,
+        "codoDer": 0.011028573425774457
+      }
+    },
+    "faceStyle": {
+      "eyeY": 0.452,
+      "eyeGap": 0.276,
+      "eyeSize": 0.066,
+      "mouthY": 0.328,
+      "mouthW": 0.14,
+      "iris": "#000000",
+      "ink": "#111111",
+      "brows": false,
+      "size": 1,
+      "eyeType": "simple",
+      "mouthType": "gato",
+      "noseType": "hocico",
+      "browType": "normal",
+      "lashes": false,
+      "freckles": false,
+      "blush": 0,
+      "noseY": 0.359,
+      "noseSize": 0.8,
+      "browY": 0,
+      "lip": "#c97b7b",
+      "nose": "#111111",
+      "shine": false,
+      "fangs": true,
+      "hidden": [],
+      "mouthX": -0.014,
+      "noseX": -0.014,
+      "eyeH": 1.12
+    }
+  },
+  "voice": {
+    "voiceId": "Xo89yYILy7XitkzKRTqE",
+    "name": "expedientegato"
+  }
+}
